@@ -60,7 +60,7 @@ resource "aws_dynamodb_table" "terraform_lock" {
 
 terraform {
   backend "s3" {
-    bucket       = "iamyekinniyayaisaiah"
+    bucket       = ""
     region       = "us-east-1"
     key          = "backend/terraform.tfstate"
     use_lockfile = true
